@@ -53,7 +53,7 @@ export const Hero = () => {
             <div className="absolute -inset-4 bg-gradient-to-r from-amber-400 to-orange-400 rounded-3xl blur-2xl opacity-20 animate-pulse"></div>
             <div className="relative rounded-3xl overflow-hidden shadow-2xl transform hover:scale-105 transition-transform duration-500">
               <img 
-                src="https://images.unsplash.com/photo-1559141680-d0bd7bc5af84" 
+                src="https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/6ezvea8s_pao-de-queijo-e-requeijao.png" 
                 alt="Pão de queijo quentinho"
                 className="w-full h-[500px] object-cover"
               />
