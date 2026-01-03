@@ -5,7 +5,7 @@ export const products = [
     id: 1,
     name: 'Pão de queijo tradicional 15g',
     description: 'Perfeito para aperitivos e lanches rápidos',
-    image: 'https://images.unsplash.com/photo-1559141680-d0bd7bc5af84',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/u4zznn1t_BCO.e7461f88-edba-406a-b051-1868dd248a18.png',
     category: 'tradicional',
     weight: '15g'
   },
@@ -13,7 +13,7 @@ export const products = [
     id: 2,
     name: 'Pão de queijo tradicional 25g',
     description: 'Tamanho ideal para o café da manhã',
-    image: 'https://images.pexels.com/photos/9304020/pexels-photo-9304020.jpeg',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/6ezvea8s_pao-de-queijo-e-requeijao.png',
     category: 'tradicional',
     weight: '25g'
   },
@@ -21,7 +21,7 @@ export const products = [
     id: 3,
     name: 'Pão de queijo tradicional 60g',
     description: 'Generoso e saboroso para qualquer ocasião',
-    image: 'https://images.unsplash.com/photo-1598142982901-df6cec10ae35',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/u4zznn1t_BCO.e7461f88-edba-406a-b051-1868dd248a18.png',
     category: 'tradicional',
     weight: '60g'
   },
@@ -29,7 +29,7 @@ export const products = [
     id: 4,
     name: 'Pão de queijo tradicional 90g',
     description: 'Extra grande para quem ama pão de queijo',
-    image: 'https://images.pexels.com/photos/34305029/pexels-photo-34305029.jpeg',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/6ezvea8s_pao-de-queijo-e-requeijao.png',
     category: 'tradicional',
     weight: '90g'
   },
@@ -37,7 +37,7 @@ export const products = [
     id: 5,
     name: 'Pão de queijo gourmet 25g',
     description: 'Sabor premium com ingredientes selecionados',
-    image: 'https://images.pexels.com/photos/13559248/pexels-photo-13559248.jpeg',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/u4zznn1t_BCO.e7461f88-edba-406a-b051-1868dd248a18.png',
     category: 'gourmet',
     weight: '25g'
   },
@@ -45,7 +45,7 @@ export const products = [
     id: 6,
     name: 'Pão de queijo gourmet 90g',
     description: 'Experiência gourmet em tamanho generoso',
-    image: 'https://images.unsplash.com/photo-1745871004799-4ff41b068b24',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/6ezvea8s_pao-de-queijo-e-requeijao.png',
     category: 'gourmet',
     weight: '90g'
   },
@@ -53,7 +53,7 @@ export const products = [
     id: 7,
     name: 'Palito de parmesão',
     description: 'Crocante e irresistível para aperitivos',
-    image: 'https://images.pexels.com/photos/34104582/pexels-photo-34104582.jpeg',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/ihh793er_palito_queijo_parmes_o_kg_c5d7292b-cd0a-4b35-832f-e395fdf3fa9b.jpeg',
     category: 'especial',
     weight: 'Un.'
   },
@@ -61,7 +61,7 @@ export const products = [
     id: 8,
     name: 'Chipa',
     description: 'Tradicional pão de queijo paraguaio',
-    image: 'https://images.pexels.com/photos/6975528/pexels-photo-6975528.jpeg',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/avwky9b2_biscoito_chipa_simples_9132_orig.jpg',
     category: 'especial',
     weight: 'Un.'
   }
