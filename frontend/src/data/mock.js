@@ -37,7 +37,7 @@ export const products = [
     id: 5,
     name: 'Pão de queijo gourmet 25g',
     description: 'Sabor premium com ingredientes selecionados',
-    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/u4zznn1t_BCO.e7461f88-edba-406a-b051-1868dd248a18.png',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/2x5udz5o_618144-pao-de-queijo-gourmet_rec.webp',
     category: 'gourmet',
     weight: '25g'
   },
@@ -45,7 +45,7 @@ export const products = [
     id: 6,
     name: 'Pão de queijo gourmet 90g',
     description: 'Experiência gourmet em tamanho generoso',
-    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/6ezvea8s_pao-de-queijo-e-requeijao.png',
+    image: 'https://customer-assets.emergentagent.com/job_4ddc3f7a-a72b-4f58-8934-5875d06880bd/artifacts/2x5udz5o_618144-pao-de-queijo-gourmet_rec.webp',
     category: 'gourmet',
     weight: '90g'
   },
@@ -93,12 +93,12 @@ export const testimonials = [
 
 export const socialLinks = {
   whatsapp: 'https://wa.me/5511931471525',
-  instagram: '#',
+  instagram: 'https://instagram.com/maxipaodequeijo',
   facebook: '#'
 };
 
 export const contactInfo = {
   phone: '(11) 93147-1525',
-  whatsappMessage: 'Fiquei interessado no pão de queijo',
+  whatsappMessage: 'Quero conhecer o pao de queijo',
   address: 'São Paulo, Brasil'
 };

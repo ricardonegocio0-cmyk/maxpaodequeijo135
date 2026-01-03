@@ -32,7 +32,7 @@ export const Hero = () => {
             <div className="flex flex-col sm:flex-row gap-4">
               <Button 
                 size="lg"
-                onClick={() => window.open('https://wa.me/5511931471525?text=Fiquei%20interessado%20no%20p%C3%A3o%20de%20queijo', '_blank')}
+                onClick={() => window.open('https://wa.me/5511931471525?text=Quero%20conhecer%20o%20pao%20de%20queijo', '_blank')}
                 className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white text-lg px-8 py-6 shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105"
               >
                 Comprar agora

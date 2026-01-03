@@ -65,7 +65,7 @@ export const Header = () => {
               Contato
             </button>
             <Button 
-              onClick={() => window.open('https://wa.me/5511931471525?text=Fiquei%20interessado%20no%20p%C3%A3o%20de%20queijo', '_blank')}
+              onClick={() => window.open('https://wa.me/5511931471525?text=Quero%20conhecer%20o%20pao%20de%20queijo', '_blank')}
               className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white shadow-lg"
             >
               <ShoppingCart className="w-4 h-4 mr-2" />
@@ -108,7 +108,7 @@ export const Header = () => {
               Contato
             </button>
             <Button 
-              onClick={() => window.open('https://wa.me/5511931471525?text=Fiquei%20interessado%20no%20p%C3%A3o%20de%20queijo', '_blank')}
+              onClick={() => window.open('https://wa.me/5511931471525?text=Quero%20conhecer%20o%20pao%20de%20queijo', '_blank')}
               className="w-full bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white"
             >
               <ShoppingCart className="w-4 h-4 mr-2" />

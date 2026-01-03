@@ -71,7 +71,7 @@ export const Footer = () => {
             <h3 className="text-lg font-bold mb-4">Redes Sociais</h3>
             <div className="flex space-x-3 mb-4">
               <a 
-                href="https://instagram.com" 
+                href="https://instagram.com/maxipaodequeijo" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-10 h-10 bg-white/10 backdrop-blur-sm rounded-full flex items-center justify-center hover:bg-white/20 transition-colors"
@@ -96,7 +96,7 @@ export const Footer = () => {
               </a>
             </div>
             <Button 
-              onClick={() => window.open('https://wa.me/5511931471525?text=Fiquei%20interessado%20no%20p%C3%A3o%20de%20queijo', '_blank')}
+              onClick={() => window.open('https://wa.me/5511931471525?text=Quero%20conhecer%20o%20pao%20de%20queijo', '_blank')}
               className="w-full bg-green-600 hover:bg-green-700 text-white"
             >
               <MessageCircle className="w-4 h-4 mr-2" />
@@ -117,7 +117,7 @@ export const Footer = () => {
 
       <div className="fixed bottom-6 right-6 z-50">
         <Button
-          onClick={() => window.open('https://wa.me/5511931471525?text=Fiquei%20interessado%20no%20p%C3%A3o%20de%20queijo', '_blank')}
+          onClick={() => window.open('https://wa.me/5511931471525?text=Quero%20conhecer%20o%20pao%20de%20queijo', '_blank')}
           size="lg"
           className="w-14 h-14 rounded-full bg-green-600 hover:bg-green-700 shadow-2xl animate-bounce"
         >

@@ -13,7 +13,7 @@ export const Products = () => {
     : products.filter(p => p.category === filter);
 
   const handleWhatsAppClick = (productName) => {
-    const message = `Olá! Fiquei interessado no ${productName}. Gostaria de mais informações!`;
+    const message = `Quero conhecer o ${productName}`;
     window.open(`https://wa.me/5511931471525?text=${encodeURIComponent(message)}`, '_blank');
   };
 
